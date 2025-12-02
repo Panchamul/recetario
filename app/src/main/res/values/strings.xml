@@ -1,0 +1,147 @@
+<resources>
+    <string name="app_name">recetario</string>
+    <string name="plato_fuerte">
+      1. Calentar la salsa de chipotle \n \n
+        2. Agregar la crema y mezclar. \n \n
+        3. Incorporar el espagueti cocido \n\n
+        4. Sazonar con sal y pimienta al gusto \n\n
+        5. Añadir el perejil y mezclar hasta que el espagueti este caliente y completamente cubierto con la salsa. \n\n
+        6. Servir y decorar con perejil picado, crema y queso desmoronado. \n
+    </string>
+
+    <string name="bebida">
+        1. Ponemos 600 gramos de fresas y 150 ml de leche entera en el vaso de la batidora. \n\n
+        2. Batimos hasta que tengamos una mezcla homogénea y sin trozos de fresas.\n\n
+        3. Servimos en los vasos y consumimos inmediatamente.\n
+    </string>
+
+    <string name="ensalda">
+        1. Secar bien con papel de cocina el atún y cortar en cubos de tamaño de un bocado con un buen cuchillo y reservar.\n\n
+        2. Rehidratar las algas wakame y las hijiki en un cuenco con agua caliente, unos 5-10 minutos. Escurrir muy bien y picar.\n\n
+        3. Lavar y picar la cebolleta muy fina y el cebollino. \n\n
+        4. Cortar en gajos el aguacate sin la piel. \n\n
+        5. Tostar las semillas de sésamo si se desea.\n\n
+        6. Disponer en un plato o fuente el pescado y mezclar con la cebolleta, la mitad del cebollino, las algas, la salsa de soja y el aceite de sésamo. \n\n
+        7. Colocar en un cuenco de servir y añadir el aguacate, al que mojaremos con un poco de zumo de lima o limón. \n\n
+        8. Añadir un poco de cayena, sal y decorar con el resto del cebollino.
+    </string>
+
+    <string name="entrada">
+        1. Cortar la coliflor en rodajas de 3cm de ancho, con cuidado de que no se desarme. \n\n
+        2. Poner los trozos de coliflor sobre una fuente apta para horno y pintar por ambos lados con aceite de oliva. \n\n
+        3. Espolvorear con sal y pimienta a gusto.\n\n
+        4. Hornear a 180°C por 20 minutos o hasta que puedas atravesar con facilidad la coliflor en el tallo con un cuchillo.
+        No quieres que se cocine demasiado tampoco porque se puede desarmar.\n\n
+        5. Retirar del horno y subir la temperatura a 250°C o al máximo que tenga tu horno. \n\n
+        6. Pintar con salsa barbecue merquén por ambos lados y regresar al horno por 5 minutos.\n\n
+        7. Retirar, dar la vuelta a los trozos y regresar al horno por 5 minutos más. \n\n
+        8. Servir con sésamo tostado y hojas de cilantro.\n\n
+    </string>
+
+    <string name="postre">
+        1. En un tazon mezclar el queso con la mermelada de piña.\n\n
+        2. Calentar una sarten y agregar la piña en trocitos.\n\n
+        3. Asar por ambos lados la piña. \n\n
+        4. Cortar por la mitad los mini cuernitos y rellenar cada uno con la mezcla de queso crema y mermelada. \n\n
+        5. Colocar por encima las piñas asadas y el coco rallado tostado. \n\n
+        6. Tapar el cuernito y servir\n\n
+    </string>
+
+    <!-- Barra de Navegación -->
+    <string name="nav_home"> Inicio </string>
+    <string name="nav_search"> Buscar </string>
+    <string name="nav_add"> Agregar </string>
+
+    <!-- Pantalla Principal -->
+    <string name="screen_title">Explorar</string>
+    <string name="recipe_image_desc">Imagen de la receta</string>
+    <!-- Filtros -->
+    <string name="filter_all">Todas</string>
+    <string name="filter_breakfast">Desayuno</string>
+    <string name="filter_lunch">Almuerzo</string>
+    <string name="filter_dinner">Cena</string>
+    <!-- Nombres de recetas de ejemplo -->
+    <string name="recipe_name_1">Quesadilla</string>
+    <string name="recipe_name_2">Ensalada de Quinoa</string>
+    <string name="recipe_name_3">Pasta con Pesto</string>
+    <string name="recipe_name_4">Sopa de Tomate</string>
+
+
+    <!-- Pantalla Principal -->
+    <string name="menu">Menu</string>
+    <string name="entradas">Entradas</string>
+    <string name="ensaladas">Ensaladas</string>
+    <string name="platos_fuertes">Platos Fuertes</string>
+    <string name="comida_oriental">Comida Oriental</string>
+    <string name="postres">Postres</string>
+    <string name="bebidas">Bebidas</string>
+    <string name="recetas">recetas</string>
+
+    <!-- Agregar/Editar Receta -->
+    <string name="agregar_receta">Agregar Receta</string>
+    <string name="editar_receta">Editar Receta</string>
+    <string name="seleccionar_imagen">Seleccionar Imagen</string>
+    <string name="nombre_receta">Nombre de la receta</string>
+    <string name="categoria">Categoría</string>
+    <string name="personas">Personas</string>
+    <string name="tiempo_minutos">Tiempo (minutos)</string>
+    <string name="dificultad">Dificultad</string>
+    <string name="facil">Fácil</string>
+    <string name="medio">Medio</string>
+    <string name="dificil">Difícil</string>
+    <string name="ingredientes">Ingredientes</string>
+    <string name="un_ingrediente_por_linea">Un ingrediente por línea</string>
+    <string name="preparacion">Preparación</string>
+    <string name="pasos_preparacion">Pasos de preparación</string>
+    <string name="guardar">Guardar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="cancelar">Cancelar</string>
+
+    <!-- Lista de Recetas -->
+    <string name="buscar_recetas">Buscar recetas...</string>
+    <string name="sin_recetas">No hay recetas disponibles</string>
+    <string name="agregar_nueva_receta">Agrega una nueva receta</string>
+
+    <!-- Menú Opciones -->
+    <string name="editar">Editar</string>
+    <string name="compartir">Compartir</string>
+    <string name="eliminar_receta">Eliminar Receta</string>
+
+    <!-- Mensajes -->
+    <string name="receta_guardada">Receta guardada exitosamente</string>
+    <string name="receta_actualizada">Receta actualizada exitosamente</string>
+    <string name="receta_eliminada">Receta eliminada exitosamente</string>
+    <string name="error_guardar">Error al guardar la receta</string>
+    <string name="error_actualizar">Error al actualizar la receta</string>
+    <string name="error_eliminar">Error al eliminar la receta</string>
+    <string name="error_cargar_imagen">Error al cargar imagen</string>
+
+    <!-- Confirmaciones -->
+    <string name="confirmar_eliminar">¿Estás seguro de que deseas eliminar esta receta?</string>
+    <string name="accion_no_deshacer">Esta acción no se puede deshacer.</string>
+
+    <!-- Validaciones -->
+    <string name="campo_requerido">Este campo es requerido</string>
+    <string name="ingrese_nombre">Ingrese el nombre de la receta</string>
+    <string name="ingrese_personas">Ingrese el número de personas</string>
+    <string name="ingrese_tiempo">Ingrese el tiempo de preparación</string>
+    <string name="seleccione_dificultad">Seleccione la dificultad</string>
+    <string name="ingrese_ingredientes">Ingrese los ingredientes</string>
+    <string name="ingrese_preparacion">Ingrese los pasos de preparación</string>
+
+    <!-- Navegación -->
+    <string name="inicio">Inicio</string>
+    <string name="agregar">Agregar</string>
+    <string name="regresar">Regresar</string>
+
+    <!-- Compartir -->
+    <string name="compartir_receta">Compartir receta</string>
+    <string name="mira_esta_receta">¡Mira esta receta!</string>
+
+    <!-- Content Descriptions -->
+    <string name="imagen_receta">Imagen de la receta</string>
+    <string name="opciones">Opciones</string>
+    <string name="buscar">Buscar</string>
+    <string name="limpiar_busqueda">Limpiar búsqueda</string>
+    <string name="sin_resultados">Sin resultados</string>
+</resources>

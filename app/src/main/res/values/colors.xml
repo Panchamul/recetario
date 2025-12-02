@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!--Colores agregados-->
+    <color name="colorPrimary">#D4AF37</color>
+    <color name="colorPrimaryDark">#B8941F</color>
+    <color name="colorAccent">#D4AF37</color>
+
+    <!-- Fondos -->
+    <color name="backgroundColor">#1a1a1a</color>
+    <color name="cardBackground">#2a2a2a</color>
+    <color name="toolbarBackground">#2a2a2a</color>
+
+    <!-- Textos -->
+    <color name="textPrimary">#FFFFFF</color>
+    <color name="textSecondary">#999999</color>
+    <color name="textHint">#666666</color>
+
+    <!-- Acentos -->
+    <color name="gold">#D4AF37</color>
+    <color name="success">#4CAF50</color>
+    <color name="error">#F44336</color>
+
+    <!-- Transparencias -->
+    <color name="overlay">#80000000</color>
+
+</resources>

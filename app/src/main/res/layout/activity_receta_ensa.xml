@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1a1a1a"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- HEADER SECTION -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="250dp">
+
+            <!-- Recipe Image -->
+            <ImageView
+                android:id="@+id/recipe_image"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ens1"
+                android:scaleType="centerCrop"
+                android:alpha="0.9" />
+
+            <!-- Dark overlay -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/gradient_overlay" />
+
+            <!-- Back button -->
+            <FrameLayout
+                android:id="@+id/btn_back"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_margin="16dp"
+                android:onClick="ensaladas">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:onClick="ensaladas"
+                    android:src="@drawable/ic_arrow_back" />
+
+            </FrameLayout>
+
+
+            <!-- Recipe Title Bottom -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:orientation="vertical"
+                android:background="@drawable/gradient_overlay"
+                android:padding="20dp">
+
+                <TextView
+                    android:id="@+id/recipe_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Poke de atún y algas con aguacate"
+                    android:textColor="@android:color/white"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/aprila_bold" />
+
+            </LinearLayout>
+
+        </FrameLayout>
+
+        <!-- INFO SECTION -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#2a2a2a"
+            android:padding="20dp"
+            android:gravity="center">
+
+            <!-- personas -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <FrameLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginBottom="8dp">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/ic_people"
+                        />
+
+                </FrameLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="1 persona"
+                    android:textColor="#B0B0B0"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/aprila_light" />
+
+            </LinearLayout>
+
+            <!-- tiempo -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <FrameLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginBottom="8dp">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/ic_time"
+                        />
+
+                </FrameLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="10 mins"
+                    android:textColor="#B0B0B0"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/aprila_light" />
+
+            </LinearLayout>
+
+            <!-- Dificultad -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <FrameLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginBottom="8dp">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/ic_favorite"
+                        />
+
+                </FrameLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Facil"
+                    android:textColor="#B0B0B0"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/aprila_light" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- CONTENT SECTION -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#1a1a1a"
+            android:padding="20dp">
+
+            <!-- Ingredients & Directions Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ingredientes"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/aprila_bold"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Ingredients List using TableLayout -->
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp">
+
+                <!-- Ingredient 1 -->
+                <TableRow
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="✓ Atún fresco"
+                        android:textColor="#B0B0B0"
+                        android:textSize="14sp"
+                        android:paddingEnd="8dp" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="150 g"
+                        android:textColor="#B0B0B0"
+                        android:textSize="14sp"
+                        android:paddingEnd="8dp" />
+
+
+                </TableRow>
+
+                <!-- Ingredient 2 -->
+                <TableRow
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="✓ Alga wakame seca "
+                        android:textColor="#B0B0B0"
+                        android:textSize="14sp"
+                        android:paddingEnd="8dp" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="3 g"
+                        android:textColor="#B0B0B0"
+                        android:textSize="14sp"
+                        android:paddingEnd="8dp" />
+
+
+                </TableRow>
+
+                <!-- Ingredient 3 -->
+                <TableRow
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="✓ Alga hijiki seca"
+                        android:textColor="#B0B0B0"
+                        android:textSize="14sp"
+                        android:paddingEnd="8dp" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="2 g"
+                        android:textColor="#B0B0B0"
+                        android:textSize="14sp"
+                        android:paddingEnd="8dp" />
+
+
+                </TableRow>
+
+                <!-- Ingredient 4 -->
+                <TableRow
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="✓ Cebolla pequeña"
+                        android:textColor="#B0B0B0"
+                        android:textSize="14sp"
+                        android:paddingEnd="8dp" />
+
+                </TableRow>
+
+                <!-- Ingredient 5 -->
+                <TableRow
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="✓ Aguacate Pequeño"
+                        android:textColor="#B0B0B0"
+                        android:textSize="14sp"
+                        android:paddingEnd="8dp" />
+
+                </TableRow>
+
+                <!-- Ingredient 6 -->
+                <TableRow
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="✓ Semillas de sesamo"
+                        android:textColor="#B0B0B0"
+                        android:textSize="14sp"
+                        android:paddingEnd="8dp" />
+
+                </TableRow>
+
+                <!-- Ingredient 7 -->
+                <TableRow
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="✓ Salsa de soja "
+                        android:textColor="#B0B0B0"
+                        android:textSize="14sp"
+                        android:paddingEnd="8dp" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="5 ml"
+                        android:textColor="#B0B0B0"
+                        android:textSize="14sp"
+                        android:paddingEnd="8dp" />
+
+
+                </TableRow>
+
+                <!-- Ingredient 8 -->
+                <TableRow
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="✓ Zumo de limón"
+                        android:textColor="#B0B0B0"
+                        android:textSize="14sp"
+                        android:paddingEnd="8dp" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="5 ml"
+                        android:textColor="#B0B0B0"
+                        android:textSize="14sp"
+                        android:paddingEnd="8dp" />
+
+                </TableRow>
+
+            </TableLayout>
+
+            <!-- Description Section -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Preparación"
+                android:textColor="#fff"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/aprila_light"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:id="@+id/recipe_description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/ensalda"
+                android:textColor="#B0B0B0"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
